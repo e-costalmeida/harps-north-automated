@@ -18,7 +18,7 @@
 
 ## 🌌 Overview
 
-**HARPS-North Data Downloader** is a Python script designed to automate the search and download of stellar observational data from the [HARPS-North archive](https://www.tng.iac.es/instruments/harps/).
+**HARPS-North Data Downloader** is a Python script designed to automate the search and download of stellar observational data from the [HARPS-North archive](https://archives.ia2.inaf.it/tng/).
 
 The script performs web scraping to retrieve available data based on a predefined list of stellar identifiers, eliminating the need to manually search for and download individual observations.
 
