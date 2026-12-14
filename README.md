@@ -83,6 +83,14 @@ Automating data retrieval helps reduce repetitive tasks and makes the preparatio
 - **Web Scraping** — automated interaction with the HARPS-North archive.
 - **Batch Data Processing** — retrieval of observational data from multiple stellar targets.
 
+## 📚 Citation
+
+If you use this code in your research, scientific work, or publications, please cite the associated research article:
+
+**[Read the research article — The Astronomical Journal (2026)](https://scixplorer.org/abs/2026AJ....172...96C/abstract)**
+
+Giving appropriate credit helps acknowledge the scientific work associated with this software.
+
 ## 📜 License
 
 This project is distributed under the **MIT License**. See the [LICENSE](LICENSE) file for details.
